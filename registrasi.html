@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrasi</title>
+  </head>
+  <body>
+    <!-- Heading utama halaman registrasi -->
+    <h1>Registrasi Akun</h1>
+
+    <!-- Form registrasi dengan padding 10px -->
+    <form style="padding: 10px">
+      <!-- Fieldset untuk mengelompokkan elemen form dengan border -->
+      <fieldset>
+        <!-- Legend menampilkan judul di atas border fieldset -->
+        <legend>Formulir Registrasi</legend>
+
+        <!-- Input text untuk nama dengan label -->
+        <label for="nama">Masukkan nama:</label>
+        <input
+          type="text"
+          id="nama"
+          name="nama"
+          placeholder="Gangsar Anjasmoro"
+          autofocus
+        />
+        <!-- autofocus membuat cursor otomatis fokus ke field ini saat halaman dibuka -->
+
+        <br />
+        <br />
+
+        <!-- Input text untuk NIM -->
+        <label for="nama">Masukkan NIM:</label>
+        <input type="text" id="nim" name="nim" placeholder="202431170" />
+
+        <br />
+        <br />
+
+        <!-- Input email dengan validasi format email otomatis -->
+        <label for="email">Masukkan email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="anjasgangsar12@gmail.com"
+        />
+
+        <br />
+        <br />
+
+        <!-- Radio button untuk memilih jenis kelamin (hanya bisa pilih satu) -->
+        <label>Jenis Kelamin</label>
+        <br />
+        <!-- name yang sama ("kelamin") membuat radio button saling eksklusif -->
+        <input type="radio" id="laki" name="kelamin" value="laki-laki" />
+        <label for="laki" style="width: auto">Laki-Laki</label>
+        <input type="radio" id="perempuan" name="kelamin" value="perempuan" />
+        <label for="perempuan" style="width: auto">Perempuan</label>
+
+        <br />
+        <br />
+
+        <!-- Dropdown select untuk memilih agama -->
+        <label for="agama">Agama:</label>
+        <select id="agama" name="agama">
+          <!-- Option adalah pilihan dalam dropdown -->
+          <option value="islam">Islam</option>
+          <option value="kristen">Kristen</option>
+          <option value="katolik">Katolik</option>
+          <option value="hindu">Hindu</option>
+          <option value="buddha">Buddha</option>
+          <option value="konghucu">Konghucu</option>
+        </select>
+
+        <br />
+        <br />
+
+        <!-- Input password untuk menyembunyikan karakter yang diketik -->
+        <label for="password">Masukkan password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="admin123"
+        />
+
+        <br />
+        <br />
+
+        <!-- Input konfirmasi password untuk memastikan password diketik dengan benar -->
+        <label for="konfirmasi">Konfirmasi password:</label>
+        <input type="password" id="konfirmasi" name="konfirmasi" />
+
+        <br />
+        <br />
+
+        <!-- Button submit untuk mengirim data form -->
+        <button type="submit">Daftar</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
